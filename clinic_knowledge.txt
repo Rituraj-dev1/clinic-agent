@@ -1,0 +1,31 @@
+SUNRISE CLINIC - KNOWLEDGE BASE
+
+DOCTORS:
+- Dr. Priya Sharma (General Physician) - MBBS, MD - 10 years experience - Available Mon/Wed/Fri 9am-5pm
+- Dr. Arjun Mehta (Paediatrician) - MBBS, DCH - 8 years experience - Available Tue/Thu/Sat 10am-6pm
+
+SERVICES & PRICING:
+- General consultation: ₹500
+- Paediatric consultation: ₹600
+- Blood test (basic panel): ₹800
+- Blood test (full panel): ₹1500
+- Vaccination (adult): ₹300-₹1200 depending on vaccine
+- ECG: ₹400
+- Urine test: ₹200
+
+FAQS:
+- Do you accept walk-ins? Yes, but appointments are prioritised
+- Is parking available? Yes, free parking for patients
+- Do you accept insurance? Yes, we accept Star Health, HDFC Ergo, and Niva Bupa
+- What to bring for first visit? ID proof, previous medical records if any
+- Do you have a lab on-site? Yes, reports within 24 hours
+
+APPOINTMENT POLICY:
+- Cancellations must be made 2 hours in advance
+- Late arrivals over 15 minutes may need to reschedule
+- Online payment accepted via UPI, card, or cash
+
+LOCATION & CONTACT:
+- Address: 14 MG Road, Bandra West, Mumbai 400050
+- Phone: 022-12345678
+- Email: contact@sunriseclinic.in
